@@ -1,0 +1,19 @@
+*{
+    background-color: rgb(224, 209, 147);
+}
+p,strong,h3{
+    background-color: white;
+    color: black;
+}
+table,th{
+    background-color: bisque;
+    color: blue;
+}
+tr{
+    background-color: aliceblue;
+    color: rgb(15, 2, 2);
+}
+td{
+    background-color: whitesmoke;
+    color: black;
+}
